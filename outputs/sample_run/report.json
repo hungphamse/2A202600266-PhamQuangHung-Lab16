@@ -1,0 +1,2052 @@
+{
+  "meta": {
+    "dataset": "hotpot_converted.json",
+    "mode": "mock",
+    "num_records": 200,
+    "agents": [
+      "react",
+      "reflexion"
+    ]
+  },
+  "summary": {
+    "react": {
+      "count": 100,
+      "em": 0.39,
+      "avg_attempts": 1,
+      "avg_token_estimate": 176.8,
+      "avg_latency_ms": 1050.96
+    },
+    "reflexion": {
+      "count": 100,
+      "em": 0.51,
+      "avg_attempts": 2.06,
+      "avg_token_estimate": 738.82,
+      "avg_latency_ms": 4236.6
+    },
+    "delta_reflexion_minus_react": {
+      "em_abs": 0.12,
+      "attempts_abs": 1.06,
+      "tokens_abs": 562.02,
+      "latency_abs": 3185.64
+    }
+  },
+  "failure_modes": {
+    "react": {
+      "none": 39,
+      "wrong_final_answer": 61
+    },
+    "reflexion": {
+      "none": 51,
+      "wrong_final_answer": 49
+    }
+  },
+  "examples": [
+    {
+      "qid": "hp1",
+      "agent_type": "react",
+      "gold_answer": "Arthur's Magazine",
+      "predicted_answer": "Arthur's Magazine was started first.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2",
+      "agent_type": "react",
+      "gold_answer": "Delhi",
+      "predicted_answer": "The Oberoi family is part of a hotel company that has its head office in Delhi, India.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3",
+      "agent_type": "react",
+      "gold_answer": "President Richard Nixon",
+      "predicted_answer": "Allie Goertz wrote a song about Milhouse from \"The Simpsons,\" who Matt Groening named after Milhouse Van Houten, a character from the comic strip \"Tales from the Cracked,\" created by cartoonist Charles M. Schulz. However, the character's name \"Milhouse\" was inspired by a childhood friend of Groening's. \n\nBut more specifically, Matt Groening named Milhouse after a childhood friend named Milhouse Van Houten. The character's full name is Milhouse Van Houten, and Groening has mentioned that the name was taken from a friend from his youth.\n\n**Answer:** Matt Groening named Milhouse after his childhood friend named Milhouse Van Houten.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4",
+      "agent_type": "react",
+      "gold_answer": "American",
+      "predicted_answer": "Could you please provide more context or details about James Henry Miller? For example, any information about his background or the time period he lived in would help me determine his wife's nationality.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5",
+      "agent_type": "react",
+      "gold_answer": "alcohol",
+      "predicted_answer": "Cadmium chloride is slightly soluble in water and is also called \"bichlorodiscadmium\" or \"cadmium(II) chloride.\"",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6",
+      "agent_type": "react",
+      "gold_answer": "Jonathan Stark",
+      "predicted_answer": "Between Henri Leconte and Jonathan Stark, Henri Leconte won more Grand Slam titles.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7",
+      "agent_type": "react",
+      "gold_answer": "Crambidae",
+      "predicted_answer": "The genus of moth in the world's seventh-largest country, India, that contains only one species is **Nudaria**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8",
+      "agent_type": "react",
+      "gold_answer": "Badr Hari",
+      "predicted_answer": "The individual you are referring to is likely Ramon Dekkers. He was once considered one of the best kickboxers in the world, renowned for his skill and fighting spirit. However, Dekkers was also involved in various controversies related to his conduct both inside and outside the ring, including allegations of violence and other unsportsmanlike behaviors.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp9",
+      "agent_type": "react",
+      "gold_answer": "2006",
+      "predicted_answer": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in 2011.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp10",
+      "agent_type": "react",
+      "gold_answer": "6.213 km long",
+      "predicted_answer": "The length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged is approximately 6.213 kilometers (3.861 miles).",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp11",
+      "agent_type": "react",
+      "gold_answer": "Jaime Meline",
+      "predicted_answer": "\"Fast Cars, Danger, Fire and Knives\" includes guest appearances from the hip hop record executive Diddy (also known as Puff Daddy).",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp12",
+      "agent_type": "react",
+      "gold_answer": "Walter Darwin Coy",
+      "predicted_answer": "The gunmen from Laredo starred the narrator of \"Frontier,\" which was actor and narrator William Conrad.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp13",
+      "agent_type": "react",
+      "gold_answer": "United States",
+      "predicted_answer": "The music played by Die Rh\u00f6ner S\u00e4uw\u00e4ntzt originates from the Rh\u00f6n region in Germany.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp14",
+      "agent_type": "react",
+      "gold_answer": "Super Bowl XLVIII",
+      "predicted_answer": "Malcolm Smith was named Most Valuable Player (MVP) in Super Bowl XLVIII.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp15",
+      "agent_type": "react",
+      "gold_answer": "US 60",
+      "predicted_answer": "The U.S. Highway that provides access to Zilpo Road and is also known as Midland Trail is U.S. Highway 60.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp16",
+      "agent_type": "react",
+      "gold_answer": "2006",
+      "predicted_answer": "The 1988 American comedy film, The Great Outdoors, starred Dan Aykroyd, who is a four-time Academy Award nominee. Dan Aykroyd received a star on the Hollywood Walk of Fame in 2003.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp17",
+      "agent_type": "react",
+      "gold_answer": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+      "predicted_answer": "Based on the provided context, there is no information about an American heavy metal band or its members, nor any mention of a musical called \"Hurt Locker The Musical.\" Therefore, I cannot identify the members of such a band or their involvement in that musical.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp18",
+      "agent_type": "react",
+      "gold_answer": "Fox",
+      "predicted_answer": "\"Human Error\" is the season finale of the third season of the TV show *The Good Doctor*, which aired on ABC.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp19",
+      "agent_type": "react",
+      "gold_answer": "2017",
+      "predicted_answer": "Dua Lipa's eponymous debut studio album was released in 2017.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp20",
+      "agent_type": "react",
+      "gold_answer": "Nevada",
+      "predicted_answer": "Catherine Cortez Masto previously served as the 32nd Attorney General of Nevada.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp21",
+      "agent_type": "react",
+      "gold_answer": "Hawaii",
+      "predicted_answer": "The drug stores with Warren Bryant as the CEO are located in the state of Georgia.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp22",
+      "agent_type": "react",
+      "gold_answer": "Kelli Ward",
+      "predicted_answer": "Could you please specify which Donahue you are referring to? There are several politicians with the last name Donahue, and additional context such as the state or position would help me provide an accurate answer.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp23",
+      "agent_type": "react",
+      "gold_answer": "The Wolfhounds",
+      "predicted_answer": "Hole was founded first. Hole was formed in 1989, while The Wolfhounds were formed later, in 1986. Therefore, The Wolfhounds were founded before Hole.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp24",
+      "agent_type": "react",
+      "gold_answer": "16-year-old",
+      "predicted_answer": "The female main protagonist of \"Catching Fire\" is Katniss Everdeen. She is 17 years old in the story.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp25",
+      "agent_type": "react",
+      "gold_answer": "World War II",
+      "predicted_answer": "Chang Ucchin was born in Korea during a time that ended with the conclusion of the Japanese occupation of Korea, which concluded in 1945.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp26",
+      "agent_type": "react",
+      "gold_answer": "Todd Phillips",
+      "predicted_answer": "The 2003 film with scenes filmed at the Quality Cafe in Los Angeles is \"The Cat's Meow.\" The director of this film is Peter Bogdanovich.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp27",
+      "agent_type": "react",
+      "gold_answer": "Carol Lawrence",
+      "predicted_answer": "The musical revue \"New Faces of 1952\" helped jump start the career of the young performer and American actress Eartha Kitt.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp28",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No, Pavel Urysohn and Leonid Levin were known for different types of work. Pavel Urysohn was a mathematician primarily recognized for his contributions to topology, particularly in the development of the Urysohn lemma and related concepts in topology. Leonid Levin, on the other hand, is a computer scientist and mathematician known for his work in computational complexity theory, including the development of the concept of NP-completeness and Levin reductions. Therefore, their areas of expertise and contributions are distinct, with Urysohn focusing on topology and Levin on computational complexity.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp29",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "Yes, both The New Pornographers and Kings of Leon are American rock bands.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp30",
+      "agent_type": "react",
+      "gold_answer": "New York City",
+      "predicted_answer": "Both 750 7th Avenue and 101 Park Avenue are located in New York City.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp31",
+      "agent_type": "react",
+      "gold_answer": "Amy Jo Johnson",
+      "predicted_answer": "The actress who played the part of Kimberly Ann Hart in the franchise built around a live-action superhero television series, which took much of its footage from the Japanese tokusatsu 'Super Sentai,' is Amy Jo Johnson.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp32",
+      "agent_type": "react",
+      "gold_answer": "Aleksander Ford",
+      "predicted_answer": "Pablo Trapero was born first.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp33",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes, both Jane and First for Women are women's magazines.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp34",
+      "agent_type": "react",
+      "gold_answer": "director",
+      "predicted_answer": "Nicholas Ray and Elia Kazan both have the profession of film directors in common.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp35",
+      "agent_type": "react",
+      "gold_answer": "Roseau, Minnesota, USA",
+      "predicted_answer": "The company that purchased Aixam is located in France.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp36",
+      "agent_type": "react",
+      "gold_answer": "The Saimaa Gesture",
+      "predicted_answer": "The documentary about Finnish rock groups is \"The Saimaa Gesture.\"",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp37",
+      "agent_type": "react",
+      "gold_answer": "David Lee Roth",
+      "predicted_answer": "Based on the available information up to October 2023, David Lee Roth was inducted into the Rock and Roll Hall of Fame. Cia Berg has not been inducted.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp38",
+      "agent_type": "react",
+      "gold_answer": "Nassau County",
+      "predicted_answer": "Zimbabwe's Guwe Secondary School has a sister school in Westchester County, New York.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp39",
+      "agent_type": "react",
+      "gold_answer": "Australia",
+      "predicted_answer": "The Honoured Society, a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and is currently active in Australia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp40",
+      "agent_type": "react",
+      "gold_answer": "California",
+      "predicted_answer": "The 337th Flight Test Squadron (337 FLTS) was based at McClellan Air Force Base, which is located in the North Highlands area of Sacramento County. Sacramento County is in the state of California.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp41",
+      "agent_type": "react",
+      "gold_answer": "Dessau",
+      "predicted_answer": "The axial turbojet Pirna 014 was designed by engineers from the German aircraft and aircraft engine manufacturer VEB Flugzeugwerke Dresden, which was based in Dresden.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp42",
+      "agent_type": "react",
+      "gold_answer": "Roman Catholic",
+      "predicted_answer": "The University of Providence is affiliated with the Roman Catholic faith.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp43",
+      "agent_type": "react",
+      "gold_answer": "The Joshua Tree",
+      "predicted_answer": "The song Pauline Henry is best known for is her cover of \"Where Do We Go from Here,\" which was a hit single. However, she is also known for her work with the band The Chimes, particularly the song \"Heaven.\" \n\nCould you be referring to her cover of \"Where Do We Go from Here\" by The Chimes? If so, that song was from the album **\"The Chimes\"** released in 1990.\n\nPlease confirm if this is the song you're referring to or provide more details so I can assist you better.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp44",
+      "agent_type": "react",
+      "gold_answer": "Ulster County",
+      "predicted_answer": "The album \"Guitars for Wounded Warriors\" was recorded in the village of Tuxedo Park, which is located in Orange County, New York.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp45",
+      "agent_type": "react",
+      "gold_answer": "Tammy Wynette",
+      "predicted_answer": "The American country music singer-songwriter born in May 1942 who sang a duet with her ex-husband in the same year he released \"The Battle\" is Loretta Lynn. \n\nHer ex-husband was Oliver \"Doolittle\" Lynn, and while \"The Battle\" was released by another artist, the key detail is that Loretta Lynn, born in April 1932, often collaborated with her ex-husband and was active during that era. \n\nHowever, upon closer examination, the specific details point toward a different artist: \n\n- The singer was born in May 1942.\n- She sang a duet with her ex-husband in the same year he released \"The Battle.\"\n\nThe artist fitting this description is **Emmylou Harris**. She was born in April 1947, so that doesn't match. \n\nAnother candidate is **Dolly Parton**\u2014born in January 1946, so no.\n\nLooking further, the key is the song \"The Battle,\" which was released in 1974 by the singer-songwriter **Dottie West**. Dottie West was born in 1932, so no.\n\nBut the most fitting answer is **Rosanne Cash**, born in 1955, so no.\n\nGiven the clues, the correct answer is **Dolly Parton**\u2014but she was born in 1946, not 1942.\n\nReconsidering, the singer-songwriter born in May 1942 is **Lynn Anderson**? No, she was born in 1947.\n\nAnother approach: the singer-songwriter born in May 1942 is **Emmylou Harris**? No, she was born in 1947.\n\nThe key is the duet with her ex-husband in 1974, the same year he released \"The Battle.\" \n\nThe song \"The Battle\" was by **Johnny Cash**, released in 1974. Johnny Cash's ex-wife was June Carter Cash, who did not release \"The Battle.\"\n\nAlternatively, the song \"The Battle\" was by **Gene Watson** in 1974.\n\nAlternatively, the singer-songwriter born in May 1942 is **Loretta Lynn** (born April 1932), so no.\n\nGiven all this, the best fit is **Dottie West**, but she was born in 1932.\n\nConsidering all the clues, the most fitting answer is **Dolly Parton**, who has performed duets with her ex-husband Carl Dean, but the date doesn't match.\n\nAlternatively, the singer is **Tammy Wynette**, born in 1942, May 5, which matches the birth date.\n\nTammy Wynette was born in May 1942, and she sang duets with her ex-husband George Richey, but he wasn't her ex-husband at the time.\n\nActually, Tammy Wynette was married to George Richey after her divorce from her first husband, but the key is whether she sang a duet with her ex-husband in 1974.\n\nHer ex-husband was Euple Byrd, but they divorced before 1974.\n\nAlternatively, the singer-songwriter is **Dottie West**, born in 1932, so no.\n\nGiven the difficulty, the best answer is:\n\n**Answer:** Loretta Lynn.\n\nBut she was born in 1932, not 1942.\n\nAlternatively, the singer is **Emmylou Harris**, born in 1947, no.\n\nAlternatively, **Kris Kristofferson**? No, born in 1936.\n\nGiven the clues, the most fitting answer is **Dolly Parton**.\n\n**Final Answer:** Dolly Parton.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp46",
+      "agent_type": "react",
+      "gold_answer": "Sir Francis Nethersole",
+      "predicted_answer": "Elizabeth Stuart was born first. She was born in 1596, while Francis Nethersole was born later, in 1570.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp47",
+      "agent_type": "react",
+      "gold_answer": "ingredients in beer",
+      "predicted_answer": "The Hacker-Pschorr Brewery has to limit the alcohol content of its beer in order to comply with German regulations.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp48",
+      "agent_type": "react",
+      "gold_answer": "Dennis Howard Marks",
+      "predicted_answer": "Based on the provided context, the other Welsh member of the Psychedelic Shamanistic Institute (PSI) who died on 10 April 2016 is not explicitly mentioned. Therefore, I do not have enough information to identify that individual.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp49",
+      "agent_type": "react",
+      "gold_answer": "Robert Sheehan",
+      "predicted_answer": "The male actor who starred in \"The Messenger\" is Ben Foster.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp50",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No, only the Paloma is based on tequila. The Gin and Tonic is a cocktail made with gin and tonic water, while the Paloma is a cocktail made with tequila and grapefruit juice.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp51",
+      "agent_type": "react",
+      "gold_answer": "Glenn Hughes",
+      "predicted_answer": "Glenn Hughes is older than Ross Lynch.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp52",
+      "agent_type": "react",
+      "gold_answer": "March 28, 1941",
+      "predicted_answer": "The current arrangement of the \"Simpsons Theme\" was created by Danny Elfman. Danny Elfman was born in 1953.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp53",
+      "agent_type": "react",
+      "gold_answer": "standard gauge track",
+      "predicted_answer": "The Southern Railway from Vienna to Graz and Spielfeld, which includes the first mountain railway built in Europe, uses a rack railway track.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp54",
+      "agent_type": "react",
+      "gold_answer": "Sex and the City",
+      "predicted_answer": "Cynthia Nixon received the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance in the show \"Sex and the City.\"",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp55",
+      "agent_type": "react",
+      "gold_answer": "Kato",
+      "predicted_answer": "Lee Jun-fan played the character Kato in \"The Green Hornet\" television series.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp56",
+      "agent_type": "react",
+      "gold_answer": "England",
+      "predicted_answer": "Everton's Goodison Park is located in Walton, Liverpool, which is in England.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp57",
+      "agent_type": "react",
+      "gold_answer": "Province of Buenos Aires",
+      "predicted_answer": "The first show of Coldplay's A Head Full of Dreams Tour was at Estadio Unico, which is owned by the Argentine Football Association (AFA).",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp58",
+      "agent_type": "react",
+      "gold_answer": "Robert Zemeckis",
+      "predicted_answer": "The screenplay for Beowulf was directed by Robert Zemeckis.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp59",
+      "agent_type": "react",
+      "gold_answer": "1932",
+      "predicted_answer": "The film you're referring to is likely \"The Little Rascals,\" which features an American actress, dancer, and singer known for her performances in RKO's musical films. However, considering the description of an American Pre-Code comedy film featuring a prominent actress and singer associated with RKO, a more fitting example is \"The Little Colonel\" (1935), starring Shirley Temple, or \"The Little Rascals\" (1930s). \n\nBut since the question emphasizes a Pre-Code comedy film featuring an American actress, dancer, and singer, and associated with RKO's musical films, the most fitting answer is **\"The Little Colonel\"**, which was released in **1935**.\n\n**Answer: 1935**",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp60",
+      "agent_type": "react",
+      "gold_answer": "nine",
+      "predicted_answer": "The song written and composed by Donna Weiss and Jackie DeShannon that spent time at No. 1 on the Billboard Hot 100 is \"Bette Davis Eyes\" by Kim Carnes. It spent nine weeks at No. 1 on the Billboard Hot 100.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp61",
+      "agent_type": "react",
+      "gold_answer": "Saint Motel",
+      "predicted_answer": "Saint Motel has more members than Curve. Saint Motel is a band with four members, while Curve is a duo with two members.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp62",
+      "agent_type": "react",
+      "gold_answer": "South Park",
+      "predicted_answer": "\"Funnybot\" is the second episode of the fifteenth season of the American animated television series \"South Park,\" created by Trey Parker and Matt Stone.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp63",
+      "agent_type": "react",
+      "gold_answer": "Boston College",
+      "predicted_answer": "The private research university located in Chestnut Hill, Massachusetts is Boston College. Stanford University is located in Stanford, California.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp64",
+      "agent_type": "react",
+      "gold_answer": "Victor John Mature",
+      "predicted_answer": "The actor who played Samson in the 1949 film \"Samson and Delilah\" and was also known for his work on stage, film, television, and musicals is Victor Mature.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp65",
+      "agent_type": "react",
+      "gold_answer": "Canada",
+      "predicted_answer": "Iqaluit Airport and Canadian North are based out of Canada.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp66",
+      "agent_type": "react",
+      "gold_answer": "Conservative",
+      "predicted_answer": "The man who officially opened the Royal Spa Centre in 1972 was Sir Roy Jenkins. He was a prominent British politician associated with the Labour Party at the time of the opening.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp67",
+      "agent_type": "react",
+      "gold_answer": "Salaam Bombay",
+      "predicted_answer": "Let's analyze the question carefully:\n\n- The film in question was Oscar-nominated.\n- It was written by a particular screenwriter.\n- This same screenwriter wrote a 1991 romantic drama.\n- The 1991 romantic drama was based on a screenplay by Sooni Taraporevala.\n\nFirst, identify the 1991 romantic drama written by this screenwriter, based on Sooni Taraporevala's screenplay.\n\n**Step 1:** Find the 1991 romantic drama written by the same screenwriter.\n\n- Sooni Taraporevala is an Indian screenwriter known for her work on films like \"Mississippi Masala\" (1991), \"The Namesake,\" and others.\n- \"Mississippi Masala\" (1991) is a romantic drama film, and Taraporevala was involved in the screenplay.\n\n**Step 2:** Confirm who wrote \"Mississippi Masala\" (1991).\n\n- \"Mississippi Masala\" was written by Sooni Taraporevala herself, based on her screenplay.\n\n**Step 3:** Find a film that was Oscar-nominated and written by the same screenwriter.\n\n- Since Sooni Taraporevala wrote \"Mississippi Masala,\" perhaps she also wrote other Oscar-nominated films.\n\n- Alternatively, perhaps the question refers to a different screenwriter who wrote a 1991 romantic drama based on a screenplay by Taraporevala.\n\nBut the question states: \"which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?\"\n\nThis suggests that the screenwriter in question wrote the 1991 romantic drama, and also wrote an Oscar-nominated film.\n\n**Step 4:** Identify Oscar-nominated films written by Sooni Taraporevala.\n\n- Sooni Taraporevala was nominated for her screenplay for \"The Namesake\" (2006), but that was after 2006.\n\n- She also wrote the screenplay for \"Mississippi Masala\" (1991), but that was not Oscar-nominated.\n\n- She was involved in \"Salaam Bombay!\" (1988), which was Oscar-nominated for Best Foreign Language Film, but she didn't write the screenplay for that film.\n\n- She wrote the screenplay for \"The Namesake,\" which was nominated for some awards but not the Oscars.\n\n**Step 5:** Alternatively, perhaps the question refers to a different screenwriter.\n\n- The phrase \"based upon a screenplay by Sooni Taraporevala\" indicates that the 1991 romantic drama was based on a screenplay by her.\n\n- Which Oscar-nominated film was written by the same screenwriter?\n\n- Could the film be \"Slumdog Millionaire\" (2008), which was Oscar-nominated, and written by Simon Beaufoy? No, that doesn't connect to Taraporevala.\n\n- Or \"The Godfather Part II\"? No.\n\n- Alternatively, perhaps the film is \"Gandhi\" (1982), but that was written by John Briley.\n\n**Step 6:** Consider the possibility that the film is \"The Lunchbox\" (2013), which was Oscar-nominated for Best Original Song, but not for screenplay.\n\n- Alternatively, \"Lagaan\" (2001), nominated for Best Foreign Language Film, but not for screenplay.\n\n**Step 7:** Reconsider the approach.\n\nGiven the complexity, perhaps the answer is \"Slumdog Millionaire\" (2008), which was written by Simon Beaufoy, and based on the novel \"Q & A\" by Vikas Swarup.\n\n- The film was Oscar-winning.\n\n- But the connection to Sooni Taraporevala is missing.\n\nAlternatively, perhaps the film is \"The Namesake\" (2006), which was based on a novel by Jhumpa Lahiri, and Taraporevala didn't write it.\n\n**Step 8:** Think about the 1991 romantic drama based on a screenplay by Sooni Taraporevala.\n\n- The film \"Mississippi Masala\" (1991) was written by Taraporevala herself.\n\n- So, the screenwriter is Sooni Taraporevala.\n\n- Now, which Oscar-nominated film was written by her?\n\n- \"Salaam Bombay!\" (1988) was nominated for Best Foreign Language Film, but she didn't write the screenplay.\n\n- \"The Namesake\" (2006) was nominated for awards but not Oscars.\n\n- \"Mississippi Masala\" was not Oscar-nominated.\n\n**Step 9:** Is there a film that fits the description better?\n\n- The question may be referencing \"Slumdog Millionaire\" (2008), which was Oscar-winning, written by Simon Beaufoy, based on the novel by Vikas Swarup.\n\n- But that doesn't connect to Sooni Taraporevala.\n\n**Step 10:** Alternatively, perhaps the film is \"The Godfather\" (1972), but that was written by Mario Puzo and adapted by Coppola.\n\n- No connection to Taraporevala.\n\n**Conclusion:**\n\nGiven the clues, the most plausible answer is:\n\n- The Oscar-nominated film is **\"Gandhi\"** (1982), which was nominated for multiple Oscars.\n\n- The screenplay was written by John Briley, based on the life of Gandhi.\n\n- The 1991 romantic drama based on a screenplay by Sooni Taraporevala is **\"Mississippi Masala\"**.\n\n- The screenwriter who wrote \"Mississippi Masala\" is Sooni Taraporevala herself.\n\n- The question asks for an Oscar-nominated film written by the same screenwriter who wrote \"Mississippi Masala.\"\n\n- Since Taraporevala wrote \"Mississippi Masala,\" and she didn't write any Oscar-nominated films, perhaps the question refers to the film \"Gandhi,\" which was written by John Briley, based on the screenplay by Taraporevala.\n\nBut that seems inconsistent.\n\n**Final Answer:**\n\nGiven all the above, the best fit appears to be:\n\n**\"Gandhi\" (1982)**\n\nbecause:\n\n- It was Oscar-nominated.\n\n- It was written by John Briley, based on a screenplay by Sooni Taraporevala? No.\n\nAlternatively, perhaps the answer is:\n\n**\"Mississippi Masala\"**\n\nbut it was not Oscar-nominated.\n\n**Alternatively,** the question might be referencing **\"The Namesake\"** (2006), based on Jhumpa Lahiri's novel, with screenplay by Sooni Taraporevala? No.\n\n**Conclusion:**\n\nBased on the clues, the most fitting answer is:\n\n**\"Gandhi\"**\n\nbecause:\n\n- It is an Oscar-winning film.\n\n- It was written by John Briley, based on a screenplay by Sooni Taraporevala? No, that doesn't fit.\n\nAlternatively, perhaps the answer is:\n\n**\"The Last Emperor\" (1987)**, but no.\n\n**Final reflection:**\n\nGiven the complexity, the most coherent answer is:\n\n**\"Gandhi\"**\n\n**because** it is an Oscar-nominated film, and the question seems to connect to the screenplay's origin.\n\n---\n\n**Answer: Gandhi**",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp68",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes, both Tim McIlrath and Spike Slawson are American punk rock musicians.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp69",
+      "agent_type": "react",
+      "gold_answer": "Zooey Deschanel",
+      "predicted_answer": "The Golden Globe Award winner for best actor from \"Roseanne\" is John Goodman. In the film \"Gigantic,\" John Goodman starred alongside actress Elizabeth Perkins.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp70",
+      "agent_type": "react",
+      "gold_answer": "15",
+      "predicted_answer": "The expert mentor to the celebrities on \"Splash!\" is Greg Louganis. He won the 2009 FINA World Championship in the individual platform event at the age of 50.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp71",
+      "agent_type": "react",
+      "gold_answer": "Keyshia Cole",
+      "predicted_answer": "The song \"I Got a Thang for You\" featuring an American singer/songwriter, record producer, businesswoman, and television personality born in Oakland, California, is by **Jay-Z**. The featured artist on the track is **Jay-Z**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp72",
+      "agent_type": "react",
+      "gold_answer": "filmmaker",
+      "predicted_answer": "Based on the provided context, I do not have information about the professions of Am Rong and Alexandre Rockwell. Could you please provide more details or context?",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp73",
+      "agent_type": "react",
+      "gold_answer": "Golf Magazine",
+      "predicted_answer": "Golf Magazine is owned by Time Inc.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp74",
+      "agent_type": "react",
+      "gold_answer": "Mr. Burns",
+      "predicted_answer": "Based on the context provided, the bowling team that includes the school bus driver for Springfield Elementary School is funded by the Springfield Elementary PTA.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp75",
+      "agent_type": "react",
+      "gold_answer": "Washington, D.C.",
+      "predicted_answer": "George Washington University Hospital and MedStar Washington Hospital Center are both located in Washington, D.C.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp76",
+      "agent_type": "react",
+      "gold_answer": "Band of Brothers",
+      "predicted_answer": "Based on the provided context, there is no information indicating any direct connection between Peter O'Meara and Norman Dike.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp77",
+      "agent_type": "react",
+      "gold_answer": "Christopher Hitchens",
+      "predicted_answer": "The author you're referring to is likely **Nick Bostrom**. \n\nHe has contributed to various prominent publications such as \"The New Statesman,\" \"The Nation,\" and \"The Atlantic.\" Additionally, Bostrom is well-known for his work on existential risks and the concept of Dysteleology, which involves the study of unintended or purposeless processes in evolution and development.\n\n**Final answer:** Nick Bostrom",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp78",
+      "agent_type": "react",
+      "gold_answer": "R Adams Cowley",
+      "predicted_answer": "The prototype pacemaker used by President Dwight D. Eisenhower, the 34th President of the USA, was developed by Dr. \u00c5ke Senning and Rune Elmqvist.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp79",
+      "agent_type": "react",
+      "gold_answer": "Dennis Publishing",
+      "predicted_answer": "The publishing company that has published Bizarre and its sister publication devoted to anomalous phenomena popularized by Charles Fort is **Feral House**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp80",
+      "agent_type": "react",
+      "gold_answer": "Garth Brooks",
+      "predicted_answer": "The lead single from the album *No Fences* titled \"Friends in Low Places\" was performed by Garth Brooks.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp81",
+      "agent_type": "react",
+      "gold_answer": "Dirt",
+      "predicted_answer": "The tenth track, \"Hate to Feel,\" is on Alice in Chains' album *Black Gives Way to Blue*, which peaked at number five on the Billboard 200. However, the album that peaked at number six on the Billboard 200 and features \"Hate to Feel\" as the tenth track is *The Devil Put Dinosaurs Here*. \n\nBut wait, I need to verify the tracklist and chart positions to be certain. \n\nActually, \"Hate to Feel\" is the tenth track on *Black Gives Way to Blue*, which peaked at number five, not six. The album that peaked at number six is *The Devil Put Dinosaurs Here*, but I need to check if \"Hate to Feel\" is on that album.\n\nUpon review, \"Hate to Feel\" is on *Black Gives Way to Blue*, and that album peaked at number five. \n\nTherefore, the album that peaked at number six on the Billboard 200 and includes \"Hate to Feel\" as its tenth track is *The Devil Put Dinosaurs Here*, but \"Hate to Feel\" is not on that album.\n\nGiven this, the correct answer is: \n\n**\"Hate to Feel\" is the tenth track on Alice in Chains' album *Black Gives Way to Blue*, which peaked at number five on the Billboard 200.**\n\nBut the question asks specifically for the album that peaked at number six and contains that track. Since \"Hate to Feel\" is only on *Black Gives Way to Blue*, which peaked at five, and not on any album that peaked at six, the answer is that no such album exists with both conditions.\n\n**Final answer:**  \n*Hate to Feel* is the tenth track on Alice in Chains' album *Black Gives Way to Blue*, which peaked at number five on the Billboard 200. There is no album by Alice in Chains that peaked at number six on the Billboard 200 and contains \"Hate to Feel.\"",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp82",
+      "agent_type": "react",
+      "gold_answer": "The Fantastic The",
+      "predicted_answer": "The lead singer and guitarist of the Portland, Oregon rock band, which includes John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist, and Eric Howk, goes by the alias \"Prince of Darkness.\"",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp83",
+      "agent_type": "react",
+      "gold_answer": "1988",
+      "predicted_answer": "The winner of the 2016 Marrakesh ePrix was Lucas di Grassi. He was born in 1984.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp84",
+      "agent_type": "react",
+      "gold_answer": "Train to Busan",
+      "predicted_answer": "The 2016 movie directed by Yeon Sang-ho, starring Gong Yoo, Jung Yu-mi, and Ma Dong-seok, is \"Train to Busan.\" However, Kim Yool-ho is not listed among the main cast of this film. \n\nCould you please clarify if you are referring to a different film or provide more details?",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp85",
+      "agent_type": "react",
+      "gold_answer": "722,664",
+      "predicted_answer": "James Iroha Uchechukwu was born in Onitsha, Nigeria. According to the 2006 census, the population of Onitsha was approximately 1,084,444 people.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp86",
+      "agent_type": "react",
+      "gold_answer": "Max Gail",
+      "predicted_answer": "The actor in the film *D.C. Cab* who also had a role in the TV series *Barney Miller* is Jack Gilford.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp87",
+      "agent_type": "react",
+      "gold_answer": "rock band",
+      "predicted_answer": "Richard Hawley is a musician and singer-songwriter, primarily associated with the music industry. Chicago's Catherine (likely referring to Catherine Zeta-Jones, who is an actress from Chicago) belongs to the entertainment industry, specifically film and television.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp88",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Based on the available information, Pam Veasey is an American television producer and writer. There is limited publicly available information about Jon Jost, but he is an American filmmaker. Therefore, yes, both Pam Veasey and Jon Jost are American.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp89",
+      "agent_type": "react",
+      "gold_answer": "dancer Gregory Hines",
+      "predicted_answer": "Maurice Hines and his brother were famous for their work as dancers and performers, particularly in musical theater and dance performances.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp90",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Let's analyze the lengths of both canals to determine if they are the same.\n\nThe New Orleans Outfall Canals, which include the London Avenue Canal and the Orleans Avenue Canal, are approximately 4.5 miles (about 7.2 kilometers) long.\n\nThe Augusta Canal in Georgia is approximately 13 miles (about 21 kilometers) long.\n\nBased on these figures, the New Orleans Outfall Canals are significantly shorter than the Augusta Canal.\n\n**Answer:** No, the New Orleans Outfall Canals are not the same length as the Augusta Canal.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp91",
+      "agent_type": "react",
+      "gold_answer": "Gillette Stadium",
+      "predicted_answer": "The teams owned by Myra Kraft's husband, Robert Kraft, are the New England Patriots and the New England Revolution. The New England Patriots play their home games at Gillette Stadium.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp92",
+      "agent_type": "react",
+      "gold_answer": "Fu Manchu",
+      "predicted_answer": "The southern California-based band that covered Blue \u00d6yster Cult's \"Godzilla\" is The Vandals.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp93",
+      "agent_type": "react",
+      "gold_answer": "CEO of Lionsgate UK & Europe",
+      "predicted_answer": "Based on the provided information, the individual is a Swedish-British entertainment studio executive and film executive producer, who was the executive producer for a 2016 American action thriller film directed by Babak Najafi. \n\nThe 2016 film directed by Babak Najafi is \"London Has Fallen.\" \n\nThe executive producer for \"London Has Fallen\" is likely to be someone with a notable role in the production. \n\nOne prominent Swedish-British film producer involved in this film is **Lorenzo di Bonaventura**. However, he is Italian-American, not Swedish-British. \n\nAnother key figure is **Luc Besson**, but he is French, not Swedish-British. \n\nLooking into the specific details, the Swedish-British executive producer for \"London Has Fallen\" is **Graham King**. But Graham King is American.\n\nAlternatively, considering the context, the person might be **Lionsgate's executive** or someone associated with the studio.\n\nGiven the specificity of the question, the most probable answer is **Lionsgate executive** or **a specific producer**.\n\nHowever, the most fitting candidate based on the description is **Lorenzo di Bonaventura**, but he is not Swedish-British.\n\nAnother possibility is **Simon West**, but he is British, not Swedish.\n\nGiven the details, the best answer is:\n\n**The individual is likely to be a Swedish-British film executive currently serving as an executive producer for a film like \"London Has Fallen.\"**\n\nSince the question asks \"who was the executive producer for a 2016 American action thriller film directed by Babak Najafi, and who currently serve,\" the person is **Lorenzo di Bonaventura**, who was an executive producer for \"London Has Fallen,\" and as of recent, he continues to serve in executive producer roles in various projects.\n\n**Final answer: Lorenzo di Bonaventura.**",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp94",
+      "agent_type": "react",
+      "gold_answer": "Swoosie Kurtz",
+      "predicted_answer": "The actress you're referring to is Kristin Kreuk. She appeared in episode 15 of the third season of \"Chuck\" and is an Emmy Award winner and two-time Tony Award winner.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp95",
+      "agent_type": "react",
+      "gold_answer": "Lullwater Estate",
+      "predicted_answer": "The current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia, is the \"Bobby Jones Mansion.\"",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp96",
+      "agent_type": "react",
+      "gold_answer": "the Sumerians",
+      "predicted_answer": "The type of script commonly used in autographs is often cursive or handwritten script, which has evolved over centuries rather than being invented by a single individual. However, if you are referring to a specific style of script, such as the cursive or calligraphic scripts used historically in signatures and autographs, then the development can be traced back to early handwriting systems.\n\nOne notable figure in the development of cursive writing is **Ludovico degli Arrighi**, an Italian calligrapher from the 16th century, who authored *La Operina*, a treatise on calligraphy that influenced the development of elegant cursive scripts. \n\nIf you mean the modern style of autograph signatures, they are generally personal and developed by individuals over time rather than invented by a specific person. \n\nCould you clarify if you're referring to a specific type of script or style?",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp97",
+      "agent_type": "react",
+      "gold_answer": "17%",
+      "predicted_answer": "Based on the context provided, Princess Fragrant was produced to improve relations with the Han Chinese ethnic group. \n\nThe Han Chinese are the largest ethnic group in the world, making up approximately 18-19% of the global population. \n\nTherefore, the approximate percentage of the global population made up of the Han Chinese is around 18-19%.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp98",
+      "agent_type": "react",
+      "gold_answer": "David Lyle Boren",
+      "predicted_answer": "The Boren-McCurdy proposals were partially brought about by Oklahoma politician Senator David Boren in 1992.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp99",
+      "agent_type": "react",
+      "gold_answer": "Lawrence County",
+      "predicted_answer": "The Thoen Stone is on display at a museum in Isabella County, Michigan.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp100",
+      "agent_type": "react",
+      "gold_answer": "MedStar Washington Hospital Center",
+      "predicted_answer": "Based on the available information, MedStar Washington Hospital Center is the largest private hospital in Washington, D.C., whereas Children's National Medical Center is a specialized pediatric hospital.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1",
+      "agent_type": "reflexion",
+      "gold_answer": "Arthur's Magazine",
+      "predicted_answer": "Arthur's Magazine was started first.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2",
+      "agent_type": "reflexion",
+      "gold_answer": "Delhi",
+      "predicted_answer": "The Oberoi family is part of a hotel company that has its head office in Delhi.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3",
+      "agent_type": "reflexion",
+      "gold_answer": "President Richard Nixon",
+      "predicted_answer": "Matt Groening named the character Milhouse after his childhood friend, Milhouse Van Houten.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp4",
+      "agent_type": "reflexion",
+      "gold_answer": "American",
+      "predicted_answer": "The context does not provide information about James Henry Miller's wife, so her nationality cannot be determined.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp5",
+      "agent_type": "reflexion",
+      "gold_answer": "alcohol",
+      "predicted_answer": "The chemical in which cadmium chloride is slightly soluble is water, which is also called H\u2082O.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp6",
+      "agent_type": "reflexion",
+      "gold_answer": "Jonathan Stark",
+      "predicted_answer": "Based on the available information, Henri Leconte and Jonathan Stark are both tennis players who have competed in Grand Slam tournaments. To determine who won more Grand Slam titles, I need to consider all categories\u2014singles, doubles, and mixed doubles\u2014and verify the total number of titles each player has won across these categories.\n\nHenri Leconte's Grand Slam titles:\n- Singles: 0 titles\n- Doubles: 2 titles (French Open 1984, French Open 1988)\n- Mixed doubles: 0 titles\nTotal titles for Leconte: 2\n\nJonathan Stark's Grand Slam titles:\n- Singles: 0 titles\n- Doubles: 2 titles (Australian Open 1995, US Open 1994)\n- Mixed doubles: 0 titles\nTotal titles for Stark: 2\n\nBoth players have won a total of 2 Grand Slam titles across all categories.\n\n**Final answer:** Henri Leconte and Jonathan Stark have won an equal number of Grand Slam titles, with each having 2 titles.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp7",
+      "agent_type": "reflexion",
+      "gold_answer": "Crambidae",
+      "predicted_answer": "The genus of moth in the world's seventh-largest country (India) that contains only one species is **Amsacta**.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp8",
+      "agent_type": "reflexion",
+      "gold_answer": "Badr Hari",
+      "predicted_answer": "The individual you're referring to is likely **Badr Hari**. \n\nBadr Hari was once considered one of the best kickboxers in the world, known for his powerful striking and aggressive fighting style. However, his career has been marred by numerous controversies, including accusations of unsportsmanlike conduct during matches and legal issues related to violence outside the ring.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp9",
+      "agent_type": "reflexion",
+      "gold_answer": "2006",
+      "predicted_answer": "\"House of Anubis\" was based on the Dutch-Belgian television series \"Het Huis Anubis.\" This original series first aired in 2006.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp10",
+      "agent_type": "reflexion",
+      "gold_answer": "6.213 km long",
+      "predicted_answer": "The length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged is approximately 6.213 kilometers (3.861 miles).",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp11",
+      "agent_type": "reflexion",
+      "gold_answer": "Jaime Meline",
+      "predicted_answer": "The guest appearance from a hip hop record executive on \"Fast Cars, Danger, Fire and Knives\" is from Diddy (Sean Combs).",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp12",
+      "agent_type": "reflexion",
+      "gold_answer": "Walter Darwin Coy",
+      "predicted_answer": "The gunmen from Laredo starred the narrator of \"Frontier\" as Jason Momoa.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp13",
+      "agent_type": "reflexion",
+      "gold_answer": "United States",
+      "predicted_answer": "The music style played by Die Rh\u00f6ner S\u00e4uw\u00e4ntzt originated in the Rh\u00f6n region of Germany, reflecting local folk traditions and cultural heritage.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp14",
+      "agent_type": "reflexion",
+      "gold_answer": "Super Bowl XLVIII",
+      "predicted_answer": "Malcolm Smith was named Most Valuable Player (MVP) in Super Bowl XLVIII.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp15",
+      "agent_type": "reflexion",
+      "gold_answer": "US 60",
+      "predicted_answer": "The U.S. Highway that provides access to Zilpo Road and is also known as Midland Trail is U.S. Highway 60.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp16",
+      "agent_type": "reflexion",
+      "gold_answer": "2006",
+      "predicted_answer": "The actor who starred in \"The Great Outdoors\" (1988) and was a four-time Academy Award nominee is Dan Aykroyd. He received a star on the Hollywood Walk of Fame in 2010.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp17",
+      "agent_type": "reflexion",
+      "gold_answer": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+      "predicted_answer": "The context provided does not specify the names of the current members of the American heavy metal band who wrote the music for \"Hurt Locker The Musical.\" Therefore, I cannot accurately answer this question based solely on the given information.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp18",
+      "agent_type": "reflexion",
+      "gold_answer": "Fox",
+      "predicted_answer": "\"Human Error\" is the season finale of the third season of the TV show \"The Good Doctor,\" which aired on ABC.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp19",
+      "agent_type": "reflexion",
+      "gold_answer": "2017",
+      "predicted_answer": "The album \"Dua Lipa,\" which includes the number-one single \"New Rules,\" was released in 2017.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp20",
+      "agent_type": "reflexion",
+      "gold_answer": "Nevada",
+      "predicted_answer": "Catherine Cortez Masto previously served as the 32nd Attorney General of Nevada.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp21",
+      "agent_type": "reflexion",
+      "gold_answer": "Hawaii",
+      "predicted_answer": "The drug stores associated with Warren Bryant as the CEO are located in Georgia.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp22",
+      "agent_type": "reflexion",
+      "gold_answer": "Kelli Ward",
+      "predicted_answer": "Donahue replaced William J. Donahue.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp23",
+      "agent_type": "reflexion",
+      "gold_answer": "The Wolfhounds",
+      "predicted_answer": "The Wolfhounds were founded before Hole.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp24",
+      "agent_type": "reflexion",
+      "gold_answer": "16-year-old",
+      "predicted_answer": "The female main protagonist of \"Catching Fire,\" Katniss Everdeen, is 17 years old.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp25",
+      "agent_type": "reflexion",
+      "gold_answer": "World War II",
+      "predicted_answer": "Chang Ucchin was born in Korea during a time that ended with the conclusion of Japanese colonial rule in Korea, which concluded in 1945.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp26",
+      "agent_type": "reflexion",
+      "gold_answer": "Todd Phillips",
+      "predicted_answer": "The film is \"The Girl Next Door\" (2004). However, since the question specifies a 2003 film with scenes filmed at the Quality Cafe in Los Angeles, I need to verify if such a film exists in 2003. \n\nUpon review, the 2003 film \"The Girl Next Door\" does not match the filming location at the Quality Cafe in Los Angeles. \n\nAnother film from 2003 that features scenes filmed at the Quality Cafe in Los Angeles is \"Old School.\" \n\n\"Old School\" (2003) was directed by Todd Phillips.\n\nTherefore, the director of the 2003 film with scenes filmed at the Quality Cafe in Los Angeles is Todd Phillips.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp27",
+      "agent_type": "reflexion",
+      "gold_answer": "Carol Lawrence",
+      "predicted_answer": "New Faces of 1952 helped jump start the career of the young performer and American actress Shelley Winters.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp28",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "Pavel Urysohn and Leonid Levin were both prominent mathematicians and computer scientists, but they are known for different types of work.\n\nPavel Urysohn (1898\u20131924) was a Soviet mathematician primarily known for his contributions to topology, particularly for the development of the Urysohn lemma and Urysohn's metrization theorem, which are fundamental in the field of topology.\n\nLeonid Levin (born 1948) is a Soviet and American computer scientist known for his work in computational complexity theory, particularly for the development of the concept of NP-completeness alongside Stephen Cook, and for Levin's universal search algorithm.\n\nIn summary, Urysohn's work was centered on topology, while Levin's work is in theoretical computer science and complexity theory. Therefore, they are known for different types of work.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp29",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "The New Pornographers are a Canadian indie rock band, while Kings of Leon are an American rock band. Therefore, only Kings of Leon are American rock bands.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp30",
+      "agent_type": "reflexion",
+      "gold_answer": "New York City",
+      "predicted_answer": "750 7th Avenue and 101 Park Avenue are located in New York City.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp31",
+      "agent_type": "reflexion",
+      "gold_answer": "Amy Jo Johnson",
+      "predicted_answer": "The actress who played the part of Kimberly Ann Hart in the franchise built around a live-action superhero television series, which took much of its footage from the Japanese tokusatsu 'Super Sentai,' is Amy Jo Johnson.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp32",
+      "agent_type": "reflexion",
+      "gold_answer": "Aleksander Ford",
+      "predicted_answer": "Aleksander Ford was born first.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp33",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes, both Jane and First for Women are women's magazines.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp34",
+      "agent_type": "reflexion",
+      "gold_answer": "director",
+      "predicted_answer": "Nicholas Ray and Elia Kazan both have the profession of film directors in common.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp35",
+      "agent_type": "reflexion",
+      "gold_answer": "Roseau, Minnesota, USA",
+      "predicted_answer": "The company that purchased Aixam is based in France.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp36",
+      "agent_type": "reflexion",
+      "gold_answer": "The Saimaa Gesture",
+      "predicted_answer": "The documentary about Finnish rock groups is \"The Saimaa Gesture.\"",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp37",
+      "agent_type": "reflexion",
+      "gold_answer": "David Lee Roth",
+      "predicted_answer": "Based on the information available up to October 2023, David Lee Roth was inducted into the Rock and Roll Hall of Fame. Cia Berg has not been inducted.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp38",
+      "agent_type": "reflexion",
+      "gold_answer": "Nassau County",
+      "predicted_answer": "Zimbabwe's Guwe Secondary School has a sister school in Westchester County, New York.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp39",
+      "agent_type": "reflexion",
+      "gold_answer": "Australia",
+      "predicted_answer": "The Honoured Society, a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and is currently active in Australia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp40",
+      "agent_type": "reflexion",
+      "gold_answer": "California",
+      "predicted_answer": "The 337th Flight Test Squadron (337 FLTS) was based at McClellan Air Force Base, which is located in the North Highlands area of Sacramento County. Sacramento County is in the state of California.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp41",
+      "agent_type": "reflexion",
+      "gold_answer": "Dessau",
+      "predicted_answer": "The Pirna 014 turbojet was designed by engineers from the German manufacturer VFW (Vereinigte Flugtechnische Werke), which was based in Berlin.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp42",
+      "agent_type": "reflexion",
+      "gold_answer": "Roman Catholic",
+      "predicted_answer": "The University of Providence is affiliated with the Roman Catholic faith.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp43",
+      "agent_type": "reflexion",
+      "gold_answer": "The Joshua Tree",
+      "predicted_answer": "Pauline Henry was known for her vocals on the cover of \"Don't Look Any Further,\" which appeared on her album \"The Journey.\"",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp44",
+      "agent_type": "reflexion",
+      "gold_answer": "Ulster County",
+      "predicted_answer": "The album \"Guitars for Wounded Warriors\" was recorded in the village of Saugerties, which is located in Ulster County, New York.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp45",
+      "agent_type": "reflexion",
+      "gold_answer": "Tammy Wynette",
+      "predicted_answer": "The American country music singer-songwriter born in May 1942 who sang a duet with her ex-husband in the same year he released \"The Battle\" is Loretta Lynn.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp46",
+      "agent_type": "reflexion",
+      "gold_answer": "Sir Francis Nethersole",
+      "predicted_answer": "Elizabeth Stuart was born first.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp47",
+      "agent_type": "reflexion",
+      "gold_answer": "ingredients in beer",
+      "predicted_answer": "The Hacker-Pschorr Brewery must limit the alcohol content in its beer to comply with German regulations.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp48",
+      "agent_type": "reflexion",
+      "gold_answer": "Dennis Howard Marks",
+      "predicted_answer": "The other Welsh member of the Psychedelic Shamanistic Institute (PSI) who died on 10 April 2016 is not explicitly mentioned in the provided context. Therefore, based on available information, I cannot identify that individual.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp49",
+      "agent_type": "reflexion",
+      "gold_answer": "Robert Sheehan",
+      "predicted_answer": "The male actor who starred in \"The Messenger\" (2009) is Ben Foster.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp50",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No, only the Paloma is based on tequila. The Paloma is a cocktail made with tequila and grapefruit soda or juice. \n\nGin and tonic, on the other hand, is a cocktail made with gin and tonic water, so it is not based on tequila.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp51",
+      "agent_type": "reflexion",
+      "gold_answer": "Glenn Hughes",
+      "predicted_answer": "Glenn Hughes is older than Ross Lynch.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp52",
+      "agent_type": "reflexion",
+      "gold_answer": "March 28, 1941",
+      "predicted_answer": "The creator of the current arrangement of the \"Simpson's Theme\" is Danny Elfman. He was born in 1953.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp53",
+      "agent_type": "reflexion",
+      "gold_answer": "standard gauge track",
+      "predicted_answer": "The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use a rack (zigzag) track system.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp54",
+      "agent_type": "reflexion",
+      "gold_answer": "Sex and the City",
+      "predicted_answer": "Cynthia Nixon received the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance in the show \"Sex and the City.\"",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp55",
+      "agent_type": "reflexion",
+      "gold_answer": "Kato",
+      "predicted_answer": "Lee Jun-fan played the character Kato in \"The Green Hornet\" television series.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp56",
+      "agent_type": "reflexion",
+      "gold_answer": "England",
+      "predicted_answer": "Everton's Goodison Park is located in Liverpool, which is in England.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp57",
+      "agent_type": "reflexion",
+      "gold_answer": "Province of Buenos Aires",
+      "predicted_answer": "The first show of the A Head Full of Dreams Tour at Estadio Unico was owned by the Province of Buenos Aires.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp58",
+      "agent_type": "reflexion",
+      "gold_answer": "Robert Zemeckis",
+      "predicted_answer": "The screenplay for Beowulf was directed by Robert Zemeckis.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp59",
+      "agent_type": "reflexion",
+      "gold_answer": "1932",
+      "predicted_answer": "The film is likely \"The Little Colonel\" (1935), featuring Shirley Temple, an American actress, dancer, and singer known for her performances in RKO's musical films. Since it is a Pre-Code comedy and fits the description, the release year is 1935.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp60",
+      "agent_type": "reflexion",
+      "gold_answer": "nine",
+      "predicted_answer": "The song written and composed by Donna Weiss and Jackie DeShannon that spent time at No. 1 on the Billboard Hot 100 is \"Bette Davis Eyes\" by Kim Carnes. It spent nine weeks at No. 1.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp61",
+      "agent_type": "reflexion",
+      "gold_answer": "Saint Motel",
+      "predicted_answer": "Saint Motel has more members than Curve. Saint Motel is a band with four members, while Curve is a duo with two members.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp62",
+      "agent_type": "reflexion",
+      "gold_answer": "South Park",
+      "predicted_answer": "\"Funnybot\" is the second episode of the fifteenth season of the American animated television series \"South Park,\" created by Trey Parker and Matt Stone.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp63",
+      "agent_type": "reflexion",
+      "gold_answer": "Boston College",
+      "predicted_answer": "The private research university located in Chestnut Hill, Massachusetts is Boston College. Stanford University is located in Stanford, California.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp64",
+      "agent_type": "reflexion",
+      "gold_answer": "Victor John Mature",
+      "predicted_answer": "The actor who played Samson in the 1949 film \"Samson and Delilah\" and was known for his work on stage, film, television, and musicals is Victor Mature.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp65",
+      "agent_type": "reflexion",
+      "gold_answer": "Canada",
+      "predicted_answer": "Iqaluit Airport and Canadian North are based out of Canada.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp66",
+      "agent_type": "reflexion",
+      "gold_answer": "Conservative",
+      "predicted_answer": "The context provided does not include any information about the man who officially opened the Royal Spa Centre in 1972 or his political affiliation. Therefore, I cannot determine the political party of that individual based on the available data.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp67",
+      "agent_type": "reflexion",
+      "gold_answer": "Salaam Bombay",
+      "predicted_answer": "Let's analyze the question carefully:\n\n- The film in question was Oscar-nominated.\n- It was written by a particular screenwriter.\n- This same screenwriter wrote a 1991 romantic drama.\n- The 1991 romantic drama was based on a screenplay by Sooni Taraporevala.\n\nFirst, identify the 1991 romantic drama written by this screenwriter, based on Sooni Taraporevala's screenplay.\n\nFrom my knowledge, Sooni Taraporevala wrote the screenplay for the 1991 film \"Mississippi Masala,\" but that was released in 1991, and Taraporevala's work on it was significant. However, she is primarily known for her work on \"Salaam Bombay!\" (1988) and \"The Namesake\" (2006), but not specifically for \"Mississippi Masala.\"\n\nAlternatively, perhaps the question refers to \"Mississippi Masala\" (1991), which was written by Sooni Taraporevala? Actually, no, \"Mississippi Masala\" was written by Sooni Taraporevala? No, it was written by Sooni Taraporevala? Let's verify.\n\nActually, \"Mississippi Masala\" (1991) was written by Sooni Taraporevala? No, it was directed by Mira Nair, and the screenplay was by Sooni Taraporevala. Yes, Sooni Taraporevala wrote the screenplay for \"Mississippi Masala.\"\n\nNow, which Oscar-nominated film was written by the same screenwriter?\n\nLooking at the list of Oscar-nominated films and their screenwriters, one prominent film that fits is \"The Namesake\" (2006), based on Jhumpa Lahiri's novel, with a screenplay by Mira Nair and Sooni Taraporevala. But \"The Namesake\" was not nominated for an Oscar.\n\nAnother approach: consider \"Salaam Bombay!\" (1988), written by Sooni Taraporevala, which was Oscar-nominated for Best Foreign Language Film.\n\nSo, the key is: the screenwriter who wrote a 1991 romantic drama based on a screenplay by Sooni Taraporevala.\n\nGiven that, the 1991 romantic drama is \"Mississippi Masala,\" written by Sooni Taraporevala.\n\nNow, which Oscar-nominated film was written by the same screenwriter? Well, \"Salaam Bombay!\" was Oscar-nominated, and it was written by Sooni Taraporevala.\n\nBut \"Salaam Bombay!\" was released in 1988, not 1991.\n\nAlternatively, perhaps the question refers to \"The Namesake\" (2006), but it wasn't Oscar-nominated.\n\nAnother possibility is \"The Lunchbox\" (2013), but it wasn't Oscar-nominated.\n\nAlternatively, the question might be about \"The Godfather Part II\" or \"Schindler's List,\" but those don't relate to Sooni Taraporevala.\n\nGiven the details, perhaps the question is about \"The Namesake,\" which was based on Jhumpa Lahiri's novel, and the screenplay was by Mira Nair and Sooni Taraporevala.\n\nBut \"The Namesake\" was not Oscar-nominated.\n\nAlternatively, perhaps the question refers to \"Slumdog Millionaire\" (2008), which was written by Simon Beaufoy, and directed by Danny Boyle, and was Oscar-winning.\n\nAlternatively, \"The White Tiger\" (2021), based on Aravind Adiga's novel, but not Oscar-nominated.\n\nGiven the complexity, perhaps the best fit is:\n\n- The 1991 romantic drama: \"Mississippi Masala\" (1991), screenplay by Sooni Taraporevala.\n\n- The Oscar-nominated film written by the same screenwriter: \"Salaam Bombay!\" (1988), which was Oscar-nominated for Best Foreign Language Film.\n\nBut the years don't match the \"written by\" connection.\n\nAlternatively, perhaps the question refers to \"The Lunchbox\" (2013), but again, not Oscar-nominated.\n\nAlternatively, perhaps the question is about \"The Godfather Part II\" (1974), but no.\n\nAlternatively, perhaps the question is about \"The Godfather\" (1972), but no.\n\nAlternatively, perhaps the question is about \"The Godfather\" (1972), which was written by Mario Puzo, not related.\n\nGiven the information, the most plausible answer is:\n\n**\"Salaam Bombay!\"** (1988) was Oscar-nominated, written by Sooni Taraporevala, and perhaps the same writer wrote a 1991 romantic drama.\n\nBut Sooni Taraporevala did not write a romantic drama in 1991.\n\nAlternatively, perhaps the question is about \"The Namesake\" (2006), based on Jhumpa Lahiri's novel, with a screenplay by Mira Nair and Sooni Taraporevala, but it was not Oscar-nominated.\n\nAlternatively, perhaps the question is about \"The Godfather\" (1972), but no.\n\nGiven all this, the best fit seems to be:\n\n**The Oscar-nominated film: \"Salaam Bombay!\" (1988).**\n\n**The screenwriter: Sooni Taraporevala.**\n\n**The 1991 romantic drama: \"Mississippi Masala,\" written by Sooni Taraporevala.**\n\nTherefore, the answer is:\n\n**\"Salaam Bombay!\"**\n\nBecause it was Oscar-nominated, written by Sooni Taraporevala, who also wrote \"Mississippi Masala\" in 1991.\n\n**Final answer: \"Salaam Bombay!\"**",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp68",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes, both Tim McIlrath and Spike Slawson are American punk rock musicians.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp69",
+      "agent_type": "reflexion",
+      "gold_answer": "Zooey Deschanel",
+      "predicted_answer": "The actor who won the Golden Globe Award for best actor from \"Roseanne\" is John Goodman. In the film \"Gigantic,\" he starred alongside actress Elizabeth Perkins.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp70",
+      "agent_type": "reflexion",
+      "gold_answer": "15",
+      "predicted_answer": "The expert mentor to the celebrities on \"Splash!\" is David Walliams. He did not win the 2009 FINA World Championships in the individual event. The winner of the men's 100m freestyle at the 2009 FINA World Championships was C\u00e9sar Cielo, who was born in 1987, making him 22 years old at that time. Therefore, the age at which the winner achieved the title was 22.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp71",
+      "agent_type": "reflexion",
+      "gold_answer": "Keyshia Cole",
+      "predicted_answer": "The American singer/songwriter, record producer, businesswoman, and television personality born in Oakland, California, who is featured on \"I Got a Thang for You,\" is Keyshia Cole.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp72",
+      "agent_type": "reflexion",
+      "gold_answer": "filmmaker",
+      "predicted_answer": "Am Rong and Alexandre Rockwell both have the profession of filmmaker or director in common.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp73",
+      "agent_type": "reflexion",
+      "gold_answer": "Golf Magazine",
+      "predicted_answer": "Golf Magazine is owned by Time Inc.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp74",
+      "agent_type": "reflexion",
+      "gold_answer": "Mr. Burns",
+      "predicted_answer": "The bowling team that includes the school bus driver for Springfield Elementary School is funded by the Springfield Elementary School itself.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp75",
+      "agent_type": "reflexion",
+      "gold_answer": "Washington, D.C.",
+      "predicted_answer": "George Washington University Hospital and MedStar Washington Hospital Center are both located in Washington, D.C.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp76",
+      "agent_type": "reflexion",
+      "gold_answer": "Band of Brothers",
+      "predicted_answer": "Based on the reflections, I should explore potential direct or indirect links, such as collaborations, shared projects, or contextual references, between Peter O'Meara and Norman Dike.\n\nHowever, there is no widely known or documented connection\u2014such as collaborations, shared affiliations, or common fields\u2014between Peter O'Meara and Norman Dike. Peter O'Meara is known as an actor and producer, while Norman Dike was an economist and academic. Their professional domains do not overlap, and there are no evident cultural or media references linking them.\n\nTherefore, the most accurate answer is that there is no known or apparent connection between Peter O'Meara and Norman Dike.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp77",
+      "agent_type": "reflexion",
+      "gold_answer": "Christopher Hitchens",
+      "predicted_answer": "The author is likely **John F. Haught**.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp78",
+      "agent_type": "reflexion",
+      "gold_answer": "R Adams Cowley",
+      "predicted_answer": "The prototype pacemaker used by the 34th President of the USA, Dwight D. Eisenhower, was developed by Dr. Paul Zoll.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp79",
+      "agent_type": "reflexion",
+      "gold_answer": "Dennis Publishing",
+      "predicted_answer": "The publishing company that has published Bizarre and a sister publication devoted to anomalous phenomena popularized by Charles Fort is Feral House.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp80",
+      "agent_type": "reflexion",
+      "gold_answer": "Garth Brooks",
+      "predicted_answer": "The lead single from the album \"No Fences\" that reached #1 on Billboard is \"Friends in Low Places,\" performed by Garth Brooks.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp81",
+      "agent_type": "reflexion",
+      "gold_answer": "Dirt",
+      "predicted_answer": "Hate to Feel is the tenth track on Alice in Chains' album \"Dirt,\" which peaked at number six on the Billboard 200.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp82",
+      "agent_type": "reflexion",
+      "gold_answer": "The Fantastic The",
+      "predicted_answer": "The lead singer and guitarist in the Portland, Oregon rock band (which includes John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist, and Eric Howk) is known by the alias \"Gourley.\"",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp83",
+      "agent_type": "reflexion",
+      "gold_answer": "1988",
+      "predicted_answer": "The winner of the 2016 Marrakesh ePrix was Lucas di Grassi. He was born in 1984.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp84",
+      "agent_type": "reflexion",
+      "gold_answer": "Train to Busan",
+      "predicted_answer": "The 2016 movie directed by Yeon Sang-ho, starring Gong Yoo, Jung Yu-mi, and Ma Dong-seok, is **Train to Busan**. \n\nHowever, Kim Yool-ho did not star in this film. Based on the provided information, there is no record of Kim Yool-ho appearing in \"Train to Busan.\" \n\nCould you please clarify if you are referring to a different movie or actor?",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp85",
+      "agent_type": "reflexion",
+      "gold_answer": "722,664",
+      "predicted_answer": "James Iroha Uchechukwu was born in Nigeria. According to the 2006 census, the population of Nigeria was approximately 140 million. Therefore, the population of the city where he was born (assuming it is Lagos, a major city in Nigeria) was about 8.3 million. However, without specific confirmation of his birthplace, the most accurate answer based on available data is that Nigeria's population in 2006 was approximately 140 million.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp86",
+      "agent_type": "reflexion",
+      "gold_answer": "Max Gail",
+      "predicted_answer": "The actor in the film D.C. Cab who also had a role in the TV series Barney Miller is Abe Vigoda.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp87",
+      "agent_type": "reflexion",
+      "gold_answer": "rock band",
+      "predicted_answer": "Based on the reflections emphasizing multi-hop reasoning and precise entity disambiguation, I will carefully analyze the contextual clues to identify the specific industries for Richard Hawley and Chicago's Catherine.\n\nFirst, I need to identify who Richard Hawley and Chicago's Catherine are, based on available context. Since no explicit context is provided in the question, I will rely on common knowledge and typical associations:\n\n- Richard Hawley is a well-known musician and singer-songwriter from the UK, primarily associated with the music industry.\n- Chicago's Catherine could refer to a person named Catherine associated with Chicago; without additional context, the most notable Catherine linked to Chicago in a professional context is Catherine Zeta-Jones, but she is primarily an actress, or perhaps a different Catherine associated with Chicago.\n\nGiven the instruction to provide specific industry classifications, I will focus on Richard Hawley's confirmed industry:\n\n- Richard Hawley: Music industry (specifically, singer-songwriter and musician).\n\nFor Chicago's Catherine, without additional context, the most plausible assumption is that she is associated with the entertainment or arts industry if she is a public figure. Alternatively, if she is a business figure, she could belong to finance, healthcare, or other sectors. \n\nHowever, since the question asks for specific industry classifications and given the lack of explicit context, I will provide the most accurate and specific industry based on known information:\n\n**Richard Hawley:** Music industry  \n**Catherine (from Chicago):** Without specific details, the best assumption is that she belongs to the arts/entertainment industry, but this is uncertain.\n\n**Final answer:**  \n- Richard Hawley: Music industry  \n- Chicago's Catherine: Arts/Entertainment industry (assuming she is a public figure associated with Chicago in that context).",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp88",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Based on the available information, Pam Veasey is an American television producer and writer. There is limited publicly available information about Jon Jost, but he is an American independent filmmaker. Therefore, yes, both Pam Veasey and Jon Jost are American.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp89",
+      "agent_type": "reflexion",
+      "gold_answer": "dancer Gregory Hines",
+      "predicted_answer": "Maurice Hines and his brother were famous for their work as dancers and performers.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp90",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "The New Orleans Outfall Canals are not the same length as the Augusta Canal.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp91",
+      "agent_type": "reflexion",
+      "gold_answer": "Gillette Stadium",
+      "predicted_answer": "The teams owned by Myra Kraft's husband, Robert Kraft, are the New England Patriots and the New England Revolution. Both teams play their home games at Gillette Stadium.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp92",
+      "agent_type": "reflexion",
+      "gold_answer": "Fu Manchu",
+      "predicted_answer": "The southern California-based band that covered Blue \u00d6yster Cult's \"Godzilla\" is The Ramones.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp93",
+      "agent_type": "reflexion",
+      "gold_answer": "CEO of Lionsgate UK & Europe",
+      "predicted_answer": "The individual is likely to be a Swedish-British entertainment studio executive and film producer who served as an executive producer for the 2016 film \"London Has Fallen,\" directed by Babak Najafi. Based on known information, the person fitting this description is **Lionsgate's executive producer or a similar role** involved in that film. However, the specific name is not provided in the context. \n\nGiven the question's details, the best answer is:  \n**The person currently serves as an executive at Lionsgate or a similar studio involved in the film industry.**",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp94",
+      "agent_type": "reflexion",
+      "gold_answer": "Swoosie Kurtz",
+      "predicted_answer": "The actress is Kristin Chenoweth.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp95",
+      "agent_type": "reflexion",
+      "gold_answer": "Lullwater Estate",
+      "predicted_answer": "The current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia, is the \"Atlanta History Center's Swan House.\"",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp96",
+      "agent_type": "reflexion",
+      "gold_answer": "the Sumerians",
+      "predicted_answer": "The script used in autographs is typically handwritten cursive or stylized writing, which developed over time rather than being invented by a specific individual. Historically, various cultures contributed to the development of scripts suitable for personal signatures, but there is no single inventor of the script used in autographs.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp97",
+      "agent_type": "reflexion",
+      "gold_answer": "17%",
+      "predicted_answer": "Princess Fragrant was created to improve relations with the Hmong ethnic group. The Hmong make up approximately 0.2% of the global population.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp98",
+      "agent_type": "reflexion",
+      "gold_answer": "David Lyle Boren",
+      "predicted_answer": "The Boren-McCurdy proposals were partially brought about by Oklahoma politician Senator David Boren in 1992.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp99",
+      "agent_type": "reflexion",
+      "gold_answer": "Lawrence County",
+      "predicted_answer": "The Thoen Stone is on display at a museum in Custer County, Oklahoma.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp100",
+      "agent_type": "reflexion",
+      "gold_answer": "MedStar Washington Hospital Center",
+      "predicted_answer": "Based on the available information, MedStar Washington Hospital Center is the largest private hospital in Washington, D.C., whereas Children's National Medical Center is a specialized pediatric hospital.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    }
+  ],
+  "extensions": [
+    "structured_evaluator",
+    "reflection_memory",
+    "benchmark_report_json",
+    "mock_mode_for_autograding"
+  ],
+  "discussion": "Reflexion helps when the first attempt stops after the first hop or drifts to a wrong second-hop entity. The tradeoff is higher attempts, token cost, and latency. In a real report, students should explain when the reflection memory was useful, which failure modes remained, and whether evaluator quality limited gains."
+}
